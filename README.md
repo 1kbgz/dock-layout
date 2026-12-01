@@ -1,3 +1,6 @@
+> [!NOTE]
+> Deprecated, use `regular-layout`
+
 # dock-layout
 
 Layout system
